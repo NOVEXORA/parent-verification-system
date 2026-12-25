@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "297452402253",
+    "project_id": "pvsgmrp",
+    "storage_bucket": "pvsgmrp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:297452402253:android:de54dfccf2d375c9b10e04",
+        "android_client_info": {
+          "package_name": "com.example.parent_verification_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAB1H4zbu5FhDNQR3RXpsXap-4BsP8TRwY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
